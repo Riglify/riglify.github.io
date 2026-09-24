@@ -8,7 +8,6 @@
     
 <link rel="stylesheet" href="file:///storage/emulated/0/Download/Coding%20Testing/css/riglify-styles.css" />
 <link rel="stylesheet" href="/css/styles.css" />
-<link rel="stylesheet" href="styles.css">
     
     <!-- Phoenix Code (PC) -->
     <link rel="stylesheet" href="http://localhost:55866/riglify.github.io-main/css/styles.css" />
@@ -40,7 +39,7 @@
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></link>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/filesaver.js/2.0.5/FileSaver.min.js"></script>
     
 </head>
@@ -61,7 +60,6 @@
         <!-- CONTENT -->
 
         <div class="auth-content">
-            
 
             <!-- LOGO -->
 
@@ -76,12 +74,6 @@
                 Connect your account to save imports,
                 access cloud features, and manage assets.
             </p>
-            
-<!-- >>>>>> -->           <div style="background-color: yellow;color: black;text-align: center;">
-                <p style="color: black;">
-                    <i class="fa-solid fa-triangle-exclamation"></i> <b>NOTE:</b>
-                    Account connecting is in progress as well. This will be worked on after the avatar importer. The login links work but the dashboard and other pages are unavailable at this time.</p>
-            </div>
 
             <!-- BUTTONS -->
 
@@ -100,7 +92,7 @@ onclick="window.location.href='https://riglify.onrender.com/auth/discord'"
 
                 </button>
 
-                <!-- github -->
+                <!-- ROBLOX -->
 
                 <button class="roblox-btn" onclick="window.location.href='https://riglify.onrender.com/auth/github'">
 
@@ -212,95 +204,8 @@ onclick="window.location.href='https://riglify.onrender.com/auth/discord'"
 
 </nav>
     
-    <div id="operational-announcement" style="display:none;">
-    <div class="announcement-content">
-        <i class="fa-solid fa-circle-check"></i>
-
-        <div>
-            <strong>All Systems Operational</strong>
-            <p>
-                Riglify is currently operating normally!
-            </p>
-        </div>
-    </div>
-</div>
     
     
-    <div id="backend-announcement">
-    <div class="backend-announcement-content">
-        <i class="fa-solid fa-hammer"></i>
-
-        <div>
-            <strong>This project is still in development!</strong>
-            <p>
-                Welcome to Riglify! I am still working on the avatar importer, but don't worry, I feel like I am getting really close to finishing. Please stay tuned by joining the official Discord server or Telegram channel in the footer below! :)
-            </p>
-        </div>
-    </div>
-</div>
-
-
-<br />
-<div class="avatar-maintenance-notice">
-    <div class="avatar-maintenance-icon">
-        <i class="fa-solid fa-triangle-exclamation"></i>
-    </div>
-
-    <div class="avatar-maintenance-content">
-        <h3>Avatar importing is temporarily unavailable</h3>
-        <p>
-            We're currently fixing an issue with avatar importing.
-            Please check back shortly.
-        </p>
-    </div>
-</div>
-<style>
-.avatar-maintenance-notice {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    width: 100%;
-    max-width: 900px;
-    margin: 0 auto 24px auto;
-    padding: 16px 18px;
-
-    background: #17120a;
-    border: 1px solid #854d0e;
-    border-radius: 14px;
-
-    box-shadow: 0 8px 30px rgba(0,0,0,0.18);
-}
-
-.avatar-maintenance-icon {
-    width: 42px;
-    height: 42px;
-    min-width: 42px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    background: #422006;
-    color: #facc15;
-    border-radius: 11px;
-
-    font-size: 18px;
-}
-
-.avatar-maintenance-content h3 {
-    margin: 0 0 4px 0;
-    color: #f8fafc;
-    font-size: 15px;
-    font-weight: 700;
-}
-
-.avatar-maintenance-content p {
-    margin: 0;
-    color: #a1a1aa;
-    font-size: 13px;
-    line-height: 1.5;
-}
-</style>
     
 
 <!-- HERO -->
@@ -402,14 +307,13 @@ onclick="window.location.href='https://riglify.onrender.com/auth/discord'"
 
 </div>
     
-    
     <!-- DOWNLOAD POPUP -->
 
 <div id="download-popup-overlay" class="download-popup-overlay">
 
     <div id="download-popup" class="download-popup">
 
-        <!-- PROGRESS -->
+        <!-- DOWNLOAD PROGRESS -->
 
         <div id="download-progress-screen">
 
@@ -451,21 +355,15 @@ onclick="window.location.href='https://riglify.onrender.com/auth/discord'"
                 </div>
 
             </div>
-            
-            <p class="download-progress-note">
-    Once these are all checked, your file should be successfully downloaded!
-</p>
 
-<button
-    class="download-popup-cancel"
-    onclick="cancelDownload()"
->
-    Cancel Download
-</button>
+            <p class="download-progress-note">
+                Once these are all checked, your file should be successfully downloaded!
+            </p>
 
         </div>
 
-        <!-- SUCCESS -->
+
+        <!-- DOWNLOAD SUCCESS -->
 
         <div id="download-success-screen" style="display:none;">
 
@@ -475,40 +373,110 @@ onclick="window.location.href='https://riglify.onrender.com/auth/discord'"
 
             <h2>Download successful!</h2>
 
-            <p>Your ZIP file has been downloaded successfully.</p>
+            <p class="download-popup-subtitle">
+                Your ZIP file has been downloaded successfully.
+            </p>
 
-            <button class="download-popup-close"
-                onclick="closeDownloadPopup()">
+            <div class="download-popup-section">
+
+                <h3>Import More:</h3>
+
+                <div class="download-popup-buttons">
+
+                    <a href="/avatars">Avatars</a>
+                    <a href="/bundles">Bundles</a>
+                    <a href="/models">Models</a>
+                    <a href="/items">Items</a>
+
+                </div>
+
+            </div>
+
+            <div class="download-popup-section">
+
+                <h3>Tutorials:</h3>
+
+                <div class="download-popup-buttons tutorial-buttons">
+
+                    <a href="/tutorials/prisma3d-animation">
+                        How to Animate in Prisma3D
+                    </a>
+
+                    <a href="/tutorials/importing-accessories">
+                        Importing Accessories
+                    </a>
+
+                    <a href="/tutorials/bundles-models">
+                        Bundles & Models
+                    </a>
+
+                </div>
+
+            </div>
+
+            <button
+                class="download-popup-close"
+                onclick="closeDownloadPopup()"
+            >
                 Close
             </button>
 
         </div>
 
-        <!-- FAILURE -->
+
+        <!-- DOWNLOAD FAILURE -->
 
         <div id="download-failure-screen" style="display:none;">
 
             <div class="download-popup-icon failure-icon">
-                <i class="fa-solid fa-xmark"></i>
+                <i class="fa-solid fa-x"></i>
             </div>
 
-            <h2>Download failed</h2>
+            <h2>Download failed :(</h2>
 
-            <p id="download-error-reason">
-                Unknown error.
+            <p class="download-popup-subtitle">
+                Something went wrong while preparing your download.
             </p>
 
-            <button class="download-popup-close"
-                onclick="closeDownloadPopup()">
-                Close
-            </button>
+            <div class="download-error-box">
+
+                <strong>Reason:</strong>
+
+                <span id="download-error-reason">
+                    Unknown error
+                </span>
+
+            </div>
+
+            <p class="download-failure-message">
+
+                You may try again, but if it continues to show this error,
+                please join our Discord server or Telegram server and we'll
+                be glad to help you out!
+
+            </p>
+
+            <div class="download-popup-buttons">
+
+                <button onclick="closeDownloadPopup()">
+                    Try Again
+                </button>
+
+                <a href="https://discord.gg/tUyzjXvU5f">
+                    Discord
+                </a>
+
+                <a href="https://t.me/riglify">
+                    Telegram
+                </a>
+
+            </div>
 
         </div>
 
     </div>
 
 </div>
-    
 
 <!-- FOOTER -->
 
@@ -614,22 +582,10 @@ onclick="window.location.href='https://riglify.onrender.com/auth/discord'"
     </div>
 
 </footer>
-    
 
-    <!-- scripts -->
-    <!-- ------------------------- MAIN --------------------------- -->
-<script src="/js/script.js"></script>
-<script src="https://github.com/Riglify/backend/raw/refs/heads/main/server.js"></script>
-    <!-- ------------------------- WEBCODE MOBILE DIRECTORIES --------------------------- -->  
 <script src="file:///storage/emulated/0/Download/Coding%20Testing/js/riglify-script.js"></script>
-<script src="file:///storage/emulated/0/Download/Riglify/server.js"></script>
-<!-- ------------------------- PHOENIX CODE (PC) --------------------------- -->  
-<script src="http://localhost:55866/riglify.github.io-main/js/script.js"></script>
-<script src="script.js"></script>
-<!-- ------------------------- STATUS PAGE --------------------------- -->  
-<script src="https://riglify.statuspage.io/embed/script.js"></script>    
-    
-  <!-- ------------------------- OTHER --------------------------- -->    
+<script src="/js/script.js"></script>
+<!-- Phoenix Code (PC) --><script src="http://localhost:55866/riglify.github.io-main/js/script.js"></script>
     <!-- Import the component library for 3D rendering -->
 <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
     <script>
