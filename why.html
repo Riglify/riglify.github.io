@@ -1,0 +1,979 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Why Riglify Might Be Shutting Down | Riglify</title>
+
+<meta name="description" content="Learn why Riglify may be shutting down, what's happening behind the scenes, and what the future could look like.">
+
+<link rel="stylesheet" href="/css/styles.css" />
+<link rel="stylesheet" href="file:///storage/emulated/0/Download/Coding%20Testing/css/riglify-styles.css" />  
+
+<link rel="icon" type="image/png" href="/favicons/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/favicons/favicon.svg">
+<link rel="shortcut icon" href="/favicons/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Riglify">
+<link rel="manifest" href="/favicons/site.webmanifest">
+
+<meta property="og:title" content="Why Riglify Might Be Shutting Down | Riglify">
+<meta property="og:description" content="An important update about Riglify's future and the challenges behind the project.">
+<meta property="og:image" content="https://riglify.github.io/favicons/logo_main.png">
+<meta property="og:url" content="https://riglify.github.io/why">
+<meta name="theme-color" content="#0b0d12">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why Riglify Might Be Shutting Down">
+<meta name="twitter:description" content="An important update about Riglify's future.">
+<meta name="twitter:image" content="https://riglify.github.io/favicons/logo_main.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* WHY PAGE ONLY */
+
+.why-page {
+    width: 100%;
+    max-width: 1050px;
+    margin: auto;
+    padding: 0 22px 70px;
+}
+
+.why-hero {
+    text-align: center;
+    padding: 75px 15px 55px;
+}
+
+.why-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 30px;
+    background: rgba(59,130,246,.10);
+    border: 1px solid rgba(59,130,246,.22);
+    color: #93c5fd;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 23px;
+}
+
+.why-hero h2 {
+    font-size: clamp(34px, 6vw, 55px);
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 18px;
+}
+
+.why-hero h2 span {
+    background: linear-gradient(90deg, rgb(123, 168, 255), rgb(140, 114, 255));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.why-hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #a1a1aa;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.why-status {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    margin: 0 auto 50px;
+    background: #111827;
+    border: 1px solid rgba(96,165,250,.25);
+    border-radius: 14px;
+}
+
+.why-status-icon {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(96,165,250,.12);
+    color: #60a5fa;
+    border-radius: 11px;
+    font-size: 17px;
+}
+
+.why-status h3 {
+    color: #f8fafc;
+    font-size: 15px;
+    margin: 0 0 5px;
+}
+
+.why-status p {
+    color: #a1a1aa;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.why-section {
+    margin-bottom: 48px;
+}
+
+.why-section-label {
+    color: #60a5fa;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.why-section h2 {
+    color: #f8fafc;
+    font-size: 25px;
+    font-weight: 750;
+    margin-bottom: 16px;
+}
+
+.why-section p {
+    color: #a1a1aa;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+.why-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.why-card {
+    padding: 22px;
+    background: #111827;
+    border: 1px solid rgba(148,163,184,.13);
+    border-radius: 13px;
+}
+
+.why-card i {
+    color: #60a5fa;
+    font-size: 20px;
+    margin-bottom: 13px;
+}
+
+.why-card h3 {
+    color: #f8fafc;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.why-card p {
+    font-size: 12px;
+    margin: 0;
+}
+
+.why-quote {
+    padding: 22px;
+    margin: 22px 0;
+    background: rgba(59,130,246,.07);
+    border-left: 3px solid #3b82f6;
+    border-radius: 0 12px 12px 0;
+}
+
+.why-quote p {
+    color: #cbd5e1;
+    font-style: italic;
+    margin: 0;
+}
+
+.why-link {
+    color: #60a5fa;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.why-link:hover {
+    text-decoration: underline;
+}
+
+.why-timeline {
+    border-left: 2px solid rgba(96,165,250,.25);
+    padding-left: 23px;
+    margin: 24px 0 0 8px;
+}
+
+.why-timeline-item {
+    position: relative;
+    margin-bottom: 27px;
+}
+
+.why-timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.why-timeline-item::before {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    left: -29px;
+    top: 7px;
+    border-radius: 50%;
+    background: #60a5fa;
+}
+
+.why-timeline-item h3 {
+    color: #f8fafc;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.why-timeline-item p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.why-final {
+    text-align: center;
+    padding: 35px 25px;
+    background: #111827;
+    border: 1px solid rgba(96,165,250,.2);
+    border-radius: 16px;
+    margin-top: 55px;
+}
+
+.why-final h2 {
+    font-size: 24px;
+    color: #f8fafc;
+    margin-bottom: 12px;
+}
+
+.why-final p {
+    max-width: 600px;
+    margin: auto;
+    color: #a1a1aa;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* WHY PAGE ACTION BUTTONS */
+
+.why-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 26px;
+}
+
+.why-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 12px 20px;
+    min-height: 44px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+/* PRIMARY — PURPLE */
+
+/* PRIMARY — DISCORD BLUE */
+
+.why-actions .primary-btn {
+    color: #ffffff;
+    background: linear-gradient(135deg, #5865f2, #4752c4);
+    border: 1px solid #5865f2;
+    box-shadow: 0 4px 15px rgba(88, 101, 242, 0.2);
+}
+
+.why-actions .primary-btn:hover {
+    background: linear-gradient(135deg, #7280ff, #5865f2);
+    box-shadow: 0 6px 22px rgba(88, 101, 242, 0.35);
+    transform: translateY(-2px);
+}
+
+.why-actions .primary-btn:hover {
+    background: linear-gradient(135deg, #a78bfa, #8b5cf6);
+    box-shadow: 0 6px 22px rgba(139, 92, 246, 0.35);
+    transform: translateY(-2px);
+}
+
+/* SECONDARY — DARK */
+
+.why-actions .secondary-btn {
+    color: #e4e4e7;
+    background: #1c1c29;
+    border: 1px solid #343446;
+}
+
+.why-actions .secondary-btn:hover {
+    color: #ffffff;
+    background: #29293b;
+    border-color: #6d5aa8;
+    transform: translateY(-2px);
+}
+
+.why-actions a i {
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .why-actions a {
+        width: 100%;
+    }
+}
+
+@media(max-width: 650px) {
+    .why-hero {
+        padding: 55px 5px 40px;
+    }
+
+    .why-hero h2 {
+        letter-spacing: -1.5px;
+    }
+
+    .why-status {
+        padding: 15px;
+    }
+
+    .why-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .why-section h2 {
+        font-size: 22px;
+    }
+
+    .why-final {
+        padding: 27px 17px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- AUTH MODAL -->
+
+<div id="auth-overlay">
+
+    <div id="auth-box">
+
+        <button id="auth-close" onclick="closeAuth()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="auth-content">
+
+            <img
+                src="https://riglify.github.io/favicons/logo_main.png"
+                class="auth-logo"
+                alt="Riglify"
+            >
+
+            <h1>Welcome to Riglify</h1>
+
+            <p>
+                Connect your account to save imports,
+                access cloud features, and manage assets.
+            </p>
+
+            <div style="background-color:yellow;color:black;text-align:center;">
+                <p style="color:black;">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <b>NOTE:</b>
+                    Account connecting is in progress. The dashboard
+                    and other account pages are currently unavailable.
+                </p>
+            </div>
+
+            <div class="auth-buttons">
+
+                <button
+                    class="discord-btn"
+                    onclick="window.location.href='https://riglify.onrender.com/auth/discord'"
+                >
+                    <i class="fa-brands fa-discord"></i>
+                    Continue with Discord
+                </button>
+
+                <button
+                    class="roblox-btn"
+                    onclick="window.location.href='https://riglify.onrender.com/auth/github'"
+                >
+                    <i class="fa-brands fa-github"></i>
+                    Continue with GitHub
+                </button>
+
+            </div>
+
+            <span class="auth-terms">
+                By continuing, you agree to the
+                Terms of Service and Privacy Policy.
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="left-nav">
+
+        <button class="menu-btn" onclick="openSidebar()">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="logo">
+            <img src="https://riglify.github.io/favicons/logo_main.png" alt="Riglify">
+        </div>
+
+        <div class="brand">
+            <h1>Riglify</h1>
+            <p class="brand-subtitle">
+                Roblox asset & avatar importer
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- MOBILE SIDEBAR -->
+
+    <div id="mobile-sidebar">
+
+        <div class="sidebar-top">
+
+            <a href="/"><h2>Riglify</h2></a>
+
+            <button onclick="closeSidebar()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <a href="/avatars">Avatars</a>
+        <a href="/bundles">Bundles</a>
+        <a href="/models">Models</a>
+        <a href="/items">Items</a>
+
+    </div>
+
+    <div id="sidebar-overlay" onclick="closeSidebar()"></div>
+
+
+    <!-- CENTER -->
+
+    <div class="nav-center">
+
+        <a href="/avatars">Avatars</a>
+        <a href="/bundles">Bundles</a>
+        <a href="/models">Models</a>
+        <a href="/items">Items</a>
+
+    </div>
+
+
+    <!-- RIGHT -->
+
+    <div class="nav-right">
+
+        <div class="account-wrapper" id="account-wrapper">
+
+            <button
+                class="account-btn"
+                id="login-btn"
+                onclick="openAuth()"
+            >
+                <i class="fa-solid fa-user-plus"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- PAGE ANNOUNCEMENT -->
+
+    <!--<div id="backend-announcement">
+
+    <div class="backend-announcement-content">
+
+        <i class="fa-solid fa-circle-exclamation"></i>
+
+        <div>
+
+            <strong>Want additional updates?</strong>
+
+            <p>
+                <a href="https://discord.gg/tUyzjXvU5f"
+                   style="color:inherit;text-decoration:underline;">
+                    Follow our Discord for updates.
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+</div>-->
+
+
+<!-- HERO -->
+
+<header class="why-hero">
+
+    <div class="why-eyebrow">
+        <i class="fa-solid fa-circle-info"></i>
+        An important update
+    </div>
+
+    <h2>
+        What's happening<br>
+        to <span>Riglify?</span>
+    </h2>
+
+    <p>
+        You may have heard that Riglify could be shutting down.
+        Here's an explanation of what's happening, why we're
+        considering this decision, and what could happen next.
+    </p>
+
+</header>
+
+
+<main class="why-page">
+
+
+    <!-- CURRENT STATUS -->
+
+    <div class="why-status">
+
+        <div class="why-status-icon">
+            <i class="fa-solid fa-clock"></i>
+        </div>
+
+        <div>
+
+            <h3>The future of Riglify has not been decided.</h3>
+
+            <p>
+                Riglify may continue operating, enter maintenance
+                mode, or eventually be retired. Nothing has been
+                finalized, and we'll share updates when there's
+                something confirmed.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- SECTION 1 -->
+
+    <section class="why-section">
+
+        <div class="why-section-label">
+            01 / The situation
+        </div>
+
+        <h2>Why are we considering shutting down?</h2>
+
+        <p>
+            Riglify's backend has experienced repeated outages.
+            These issues have made it increasingly difficult to
+            keep the platform running consistently and provide
+            users with a reliable experience.
+        </p>
+
+        <p>
+            Maintaining the backend, investigating errors,
+            fixing problems, and keeping everything operational
+            takes considerable time and effort.
+        </p>
+
+        <p>
+            At the moment, much of this responsibility falls
+            on one person. While I've always wanted to keep
+            improving Riglify, maintaining it under these
+            circumstances has become increasingly challenging.
+        </p>
+
+
+        <div class="why-cards">
+
+            <div class="why-card">
+
+                <i class="fa-solid fa-server"></i>
+
+                <h3>Backend instability</h3>
+
+                <p>
+                    Repeated outages have affected the reliability
+                    and availability of Riglify's importing features.
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Maintenance challenges</h3>
+
+                <p>
+                    Troubleshooting and maintaining the infrastructure
+                    requires time, resources, and additional help.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION 2 -->
+
+    <section class="why-section">
+
+        <div class="why-section-label">
+            02 / The inspiration
+        </div>
+
+        <h2>Faizda.my.id has returned.</h2>
+
+        <p>
+            Another important part of this situation is the return
+            of <strong>faizda.my.id</strong>, the website that
+            originally inspired me to create Riglify.
+        </p>
+
+        <p>
+            When the original website became unavailable, I wanted
+            to create an alternative that could help Roblox creators
+            import their avatars and assets into Prisma3D.
+        </p>
+
+        <p>
+            That idea eventually became Riglify.
+        </p>
+
+        <p>
+            Now that faizda.my.id is accessible again, it gives
+            me another reason to reconsider the direction of
+            Riglify. However, its return isn't the only reason
+            behind this situation. The ongoing backend difficulties
+            are a major part of the decision.
+        </p>
+
+        <div class="why-quote">
+
+            <p>
+                Riglify was built because I wanted to make
+                something useful for the Roblox animation community.
+                I'm grateful that people have actually used it
+                and supported the project.
+            </p>
+
+        </div>
+
+        <p>
+            Visit the website that started it all:
+            <a
+                href="https://faizda.my.id"
+                class="why-link"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                https://faizda.my.id
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </p>
+
+    </section>
+
+
+    <!-- SECTION 3 -->
+
+    <section class="why-section">
+
+        <div class="why-section-label">
+            03 / What's next?
+        </div>
+
+        <h2>What could happen to Riglify?</h2>
+
+        <p>
+            There are several possibilities I'm considering.
+            Nothing has been finalized yet.
+        </p>
+
+        <div class="why-timeline">
+
+            <div class="why-timeline-item">
+
+                <h3>Continue operating</h3>
+
+                <p>
+                    Riglify could remain available if the backend
+                    issues can be addressed and maintenance becomes manageable.
+                </p>
+
+            </div>
+
+            <div class="why-timeline-item">
+
+                <h3>Maintenance mode</h3>
+
+                <p>
+                    The website could remain online while importing
+                    features are temporarily unavailable or limited.
+                </p>
+
+            </div>
+
+            <div class="why-timeline-item">
+
+                <h3>Retirement</h3>
+
+                <p>
+                    If maintaining the project is no longer practical,
+                    Riglify could eventually be shut down.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION 4 -->
+
+    <section class="why-section">
+
+        <div class="why-section-label">
+            04 / A thank you
+        </div>
+
+        <h2>This project wouldn't be the same without you.</h2>
+
+        <p>
+            Riglify has grown beyond just a website.
+            It has developed a community of people who use it,
+            share it, suggest features, and help others.
+        </p>
+
+        <p>
+            We've even had creators make tutorials showing others
+            how to use Riglify. Seeing people share the project
+            has genuinely meant a lot.
+        </p>
+
+        <p>
+            Whether Riglify continues or eventually comes to an end,
+            I'm proud of what we've built and thankful to everyone
+            who has supported the project.
+        </p>
+
+    </section>
+
+
+    <!-- FINAL MESSAGE -->
+
+    <section class="why-final">
+
+        <h2>We're not saying goodbye just yet.</h2>
+
+        <p>
+            Until a final decision is made, Riglify's future
+            remains uncertain. I'll keep the community informed
+            as things develop.
+
+            Thank you for being part of this journey.
+        </p>
+
+<div class="why-actions">
+
+    <a
+        href="https://discord.gg/tUyzjXvU5f"
+        class="primary-btn"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        <i class="fa-brands fa-discord"></i>
+        Join our Discord
+    </a>
+
+    <a href="/" class="secondary-btn">
+        <i class="fa-solid fa-arrow-left"></i>
+        Back to Riglify
+    </a>
+
+</div>
+
+    </section>
+
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+
+            <div class="footer-logo">
+                <img
+                    src="https://riglify.github.io/favicons/logo_main.png"
+                    alt="Riglify"
+                >
+            </div>
+
+            <div>
+
+                <h3>Riglify</h3>
+
+                <p>
+                    Modern Roblox importing tools
+                    for Prisma3D creators.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <div class="footer-column">
+
+                <h4>Platform</h4>
+
+                <a href="/">Home</a>
+                <a href="/tutorials">Tutorials</a>
+                <a href="/tools">Import Tools</a>
+                <a href="/updates">Updates</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Legal</h4>
+
+                <a href="/policy">Privacy Policy</a>
+                <a href="/tos">Terms of Service</a>
+                <a href="/disclaimer">Disclaimer</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Community</h4>
+
+                <a href="https://discord.gg/tUyzjXvU5f">Discord</a>
+                <a href="https://github.com/Riglify">GitHub</a>
+                <a href="https://youtube.com/@NothingButTyler">YouTube</a>
+                <a href="https://instagram.com/nothingbuttylerofficial">Instagram</a>
+                <a href="https://twitter.com/N0th2ngB4tT2l3r">Twitter</a>
+                <a href="https://riglify.statuspage.io">Riglify Status</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- SOCIALS -->
+
+    <div class="footer-socials">
+
+        <a href="https://discord.gg/tUyzjXvU5f">
+            <i class="fa-brands fa-discord"></i>
+        </a>
+
+        <a href="https://github.com/Riglify">
+            <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://youtube.com/@NothingButTyler">
+            <i class="fa-brands fa-youtube"></i>
+        </a>
+
+        <a href="https://twitter.com/N0th2ngB4tT2l3r">
+            <i class="fa-brands fa-twitter"></i>
+        </a>
+
+        <a href="https://instagram.com/nothingbuttylerofficial">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://riglify.statuspage.io">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+        </a>
+
+    </div>
+
+
+    <!-- BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>
+            Made for Roblox animators & creators with passion.
+        </p>
+
+        <p>
+            Copyright © 2027 Riglify.
+            Not affiliated with Roblox Corporation or Prisma3D.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- MAIN SCRIPT -->
+
+<script src="/js/script.js"></script>
+<script src="file:///storage/emulated/0/Download/Coding%20Testing/js/riglify-script.css"></script>
+
+</body>
+</html>
